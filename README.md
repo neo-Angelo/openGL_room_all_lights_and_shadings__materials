@@ -49,6 +49,7 @@ Only the **point light** is active by default.
 
 - The shading model used is **Gouraud shading**, as defined by `glShadeModel(GL_SMOOTH)`.
 - This allows for smooth interpolation of light across surfaces, giving a more realistic appearance.
+- It is possible to switch between flat shading and Gouraud shading, both are in the code.
 
 ---
 
